@@ -8,19 +8,6 @@
   Turning unstructured data, LLMs, and scalable web architectures into practical production systems.
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/muzanghazy">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/muzan.ghazy/">
-    <img src="https://img.shields.io/badge/Instagram-Reels-E4405F?style=for-the-badge&logo=instagram" alt="Instagram" />
-  </a>
-  <a href="mailto:muzan.m.ghazy@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-
 ## About Me
 
 Software Engineer (**5+ years**) and **M.Sc. candidate in Artificial Intelligence** at Aleppo University, focused on bridging full-stack engineering with applied AI, RAG pipelines, speech/audio processing, and workflow automation.
@@ -41,13 +28,13 @@ Software Engineer (**5+ years**) and **M.Sc. candidate in Artificial Intelligenc
 ## Featured Projects
 
 - **AI-Powered Medical Report Automation** — `n8n` · `Ollama (Qwen)` · `Telegram Bot API`  
-  Automated pipeline converting handwritten report images into structured records with local inference. ([Repo](#) · [Workflow Notes](#))
+  Automated pipeline converting handwritten report images into structured records with local inference.
 - **RAG Document Assistant** — `Python` · `ChromaDB` · `Hybrid Retrieval`  
-  Document Q&A system with semantic chunking, metadata filtering, and re-ranking. ([Repo](#))
+  Document Q&A system with semantic chunking, metadata filtering, and re-ranking.
 - **Visual & Semantic Product Search** — `CNN` · `BERT` · `FAISS`  
-  Multimodal similarity retrieval for product discovery and recommendations. ([Repo](#))
+  Multimodal similarity retrieval for product discovery and recommendations.
 - **Voice Command Web Navigation** — `MFCC` · `Spectrograms` · `Frontend`  
-  Speech-driven command classification integrated into a browser interface. ([Repo](#))
+  Speech-driven command classification integrated into a browser interface. 
 
 
 ## Education
