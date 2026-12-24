@@ -10,7 +10,7 @@
 
 ## About Me
 
-Software Engineer (**5+ years**) and **M.Sc. candidate in Artificial Intelligence** at Aleppo University, focused on bridging full-stack engineering with applied AI, RAG pipelines, speech/audio processing, and workflow automation.
+Software Engineer (**5+ years**) and **M.Sc. Artificial Intelligence Student** at Aleppo University, focused on bridging full-stack engineering with applied AI, RAG pipelines, speech/audio processing, and workflow automation.
 
 - **Core Focus:** LLM & Agent Workflows, RAG Systems, Semantic Search, Speech/Audio AI, Scalable Web Architecture
 - **Community & Content:** Sharing practical Arabic tutorials, system breakdowns, and career notes on [Instagram](https://www.instagram.com/muzan.ghazy/)
